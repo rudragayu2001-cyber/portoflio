@@ -20,22 +20,20 @@ const illustration = {
 };
 
 const greeting = {
-  username: "Ankit Pal Singh",
-  title: "Hi, I'm Ankit Pal Singh",
+  username: "Gayatri Shridhar Kapse",
+  title: "Hi, I'm Gayatri Shridhar Kapse",
   subTitle: emoji(
-    "Software Development Engineer building scalable cloud platforms, event-driven backend systems, Android products and open-source Linux tooling. I love designing reliable distributed systems across AWS, OCI and GCP, optimizing high-volume data pipelines, and turning complex engineering problems into polished products. 🚀"
+    "Software Development Engineer in Bangalore building large-scale search, autosuggest and personalisation at Instamart (Swiggy). I work on backend systems, Redis caching, ML-serving integration, relevance tuning and production rollouts — with strong experience in distributed systems, latency optimisation and reliable releases. 🚀"
   ),
-  resumeLink:
-    "https://drive.google.com/file/d/1-hPg_bKHS5iA3ehDBrIS6NEwROS549Yn/view?usp=sharing",
+  resumeLink: "",
   displayGreeting: true
 };
 
 // Social Media Links
 
 const socialMediaLinks = {
-  github: "https://github.com/Ankit3002",
-  linkedin: "https://www.linkedin.com/in/ankit-pal-singh-640716200/",
-  gmail: "hmankit2003@gmail.com",
+  linkedin: "https://www.linkedin.com/in/gayatri-shridhar-kapse",
+  gmail: "rudragayu2001@gmail.com",
   display: true
 };
 
@@ -44,16 +42,16 @@ const socialMediaLinks = {
 const skillsSection = {
   title: "Engineering Superpowers",
   subTitle:
-    "CLOUD-NATIVE SOFTWARE ENGINEER SPECIALIZING IN DISTRIBUTED SYSTEMS, DATA PIPELINES, BACKEND PLATFORMS AND ANDROID EXPERIENCES",
+    "BACKEND ENGINEER SPECIALIZING IN LARGE-SCALE SEARCH, PERSONALISATION, DISTRIBUTED CACHING AND PRODUCTION OPERATIONS",
   skills: [
     emoji(
-      "⚡ Build event-driven services, scraping platforms and proxy infrastructure processing millions of daily requests with high availability."
+      "⚡ Own Instamart Search and Autosuggest across discovery, suggest and orchestrator services — AS personalisation, contextual search, filters and HC/MC/LC relevance."
     ),
     emoji(
-      "⚡ Design scalable data ingestion and streaming pipelines using OCI Data Flow, Delta Lake, Spark, Kafka and cloud-native observability."
+      "⚡ Design and tune search backends with Redis caching, Elasticsearch/OpenSearch, Databricks pipelines and ML-serving integration at production scale."
     ),
     emoji(
-      "⚡ Ship production-grade apps and APIs using Java, Kotlin, Spring Boot, Python, Go, Node.js, Redis, Docker and modern databases."
+      "⚡ Ship reliable releases with canaries, experiments, monitoring (Grafana/Eagleeye), SLTs/regressions and end-to-end incident ownership on-call."
     )
   ],
 
@@ -79,8 +77,8 @@ const skillsSection = {
       fontAwesomeClassname: "fab fa-js"
     },
     {
-      skillName: "Android",
-      fontAwesomeClassname: "fab fa-android"
+      skillName: "Redis",
+      fontAwesomeClassname: "fas fa-database"
     },
     {
       skillName: "Docker",
@@ -95,8 +93,8 @@ const skillsSection = {
       fontAwesomeClassname: "fas fa-database"
     },
     {
-      skillName: "Cloud",
-      fontAwesomeClassname: "fas fa-cloud"
+      skillName: "Spring Boot",
+      fontAwesomeClassname: "fas fa-leaf"
     }
   ],
   display: true
@@ -112,10 +110,10 @@ const educationInfo = {
       logo: require("./assets/images/iit_mandi.png"),
       subHeader: "B.Tech - School of Computing and Engineering Department",
       duration: "2020 - 2024",
-      desc: "Coursework focused on core computer science foundations and applied data systems.",
+      desc: "Mandi, Himachal Pradesh — core computer science foundations and applied data systems.",
       descBullets: [
-        "Data Structures & Algorithms, Operating Systems, OOPS, Computer Networks and Computer Organization.",
-        "Deep Learning, Data Science, Linear Algebra and applied machine learning fundamentals."
+        "DSA, Operating Systems, OOPS, Computer Networks and Computer Organization.",
+        "Deep Learning, Data Science (1–3), Linear Algebra and related coursework."
       ]
     }
   ]
@@ -127,20 +125,20 @@ const techStack = {
   viewSkillBars: true,
   experience: [
     {
-      Stack: "Cloud & Distributed Systems",
-      progressPercentage: "95%"
-    },
-    {
-      Stack: "Backend Engineering",
+      Stack: "Backend & Search Systems",
       progressPercentage: "92%"
     },
     {
-      Stack: "Data Pipelines & Streaming",
-      progressPercentage: "88%"
+      Stack: "Distributed Systems & Caching",
+      progressPercentage: "90%"
     },
     {
-      Stack: "Android & Product UI",
-      progressPercentage: "84%"
+      Stack: "Data/ML Pipelines",
+      progressPercentage: "85%"
+    },
+    {
+      Stack: "Production Operations",
+      progressPercentage: "88%"
     }
   ],
   displayCodersrank: false
@@ -152,50 +150,27 @@ const workExperiences = {
   display: true,
   experience: [
     {
-      role: "Member of Technical Staff (IC2)",
-      company: "Oracle",
-      companylogo: require("./assets/images/oracle.png"),
-      date: "Feb 2026 - Present",
-      desc: "Building scalable cloud data infrastructure and platform observability on OCI.",
+      role: "Software Developer I",
+      company: "Instamart - Swiggy",
+      companylogo: require("./assets/images/logo.png"),
+      date: "July 2024 - Present",
+      desc: "Bangalore — search, autosuggest and personalisation for Instamart at scale.",
       descBullets: [
-        "Designed and optimized scalable data ingestion pipelines using OCI Data Flow and Delta Lake; reduced streaming lag by tuning batch size, output file size and compute configurations.",
-        "Re-architected cloud infrastructure using Terraform by segregating environments and teams into separate compartments.",
-        "Enabled region-wise and environment-specific alarm deployments to improve observability, ownership and resource tracking."
+        "Worked on Instamart Search and Autosuggest with focus on AS personalisation, contextual search/discovery, search page filters and HC-MC-LC across im-discovery-service, im-suggest-service and im-search-orchestrator.",
+        "Implemented HC/MC/LC relevance and ranking changes; integrated Redis caching, ML-serving, experimentation (canaries, XPs) and production monitoring (metrics, logs, alerts).",
+        "Managed end-to-end deployments (CMRs, IMDS/IMSS/IMSO releases, 0-1-10-full canaries) and debugged latency with Grafana/Eagleeye.",
+        "Built Databricks jobs for personalisation backfills, scaled shared Redis clusters, and maintained unit tests, SLTs and E2E regressions while owning on-call incidents."
       ]
     },
     {
-      role: "Software Development Engineer 1",
-      company: "Anakin Skywalker Pvt LTD",
-      companylogo: require("./assets/images/anakin.webp"),
-      date: "Aug 2024 - Jan 2026",
-      desc: "Engineered high-throughput cloud automation platforms for large-scale scraping, proxy routing and account generation.",
-      descBullets: [
-        "Built event-driven AWS scraping services processing 5M+ daily requests with 99.9% uptime using Redis caching and Dockerized microservices.",
-        "Designed a multi-cloud proxy management platform across AWS, GCP and third-party providers with intelligent rotation, static sessions and auto-scaling.",
-        "Applied machine learning to classify proxies by performance and cost, enabling optimal routing and significant cost reduction.",
-        "Developed an automated account generation system with UI automation, parallel subprocess execution and efficient multithreading/multiprocessing."
-      ]
-    },
-    {
-      role: "Open Source Contributor - Google Summer of Code",
-      company: "The Linux Foundation",
-      companylogo: require("./assets/images/GSoC_logo.svg.png"),
-      date: "Apr 2024 - Nov 2024",
-      desc: "Contributed to the Common Unix Printing System and Linux printing stack.",
-      descBullets: [
-        "Developed a native printer application supporting a wide range of printers and improving open-source printer compatibility.",
-        "Packaged the solution as a Snap application for easy installation on Linux with a web interface for printer configuration."
-      ]
-    },
-    {
-      role: "Software Development Engineer Intern",
+      role: "SDE Intern",
       company: "Ace Online",
       companylogo: require("./assets/images/ace.png"),
-      date: "Jan 2023 - Jul 2023",
-      desc: "Worked on Android product experiences, UI quality and testing reliability.",
+      date: "Jan 2023 - July 2023",
+      desc: "Hyderabad — Java/Spring Boot microservices for the Ace Online product.",
       descBullets: [
-        "Created a user-friendly Android interface using Jetpack Compose and added 20+ polished animations.",
-        "Developed test cases using JUnit, Mockito and Espresso, ensuring 99% test coverage and robust functionality validation."
+        "Contributed to Ace Online using Java and Spring Boot, implementing enhancements and maintaining microservices aligned with product requirements.",
+        "Ensured code quality through unit testing (JUnit, Mockito) and improved maintainability with UML documentation for microservices."
       ]
     }
   ]
@@ -204,7 +179,7 @@ const workExperiences = {
 /* Your Open Source Section to View Your Github Pinned Projects */
 
 const openSource = {
-  showGithubProfile: "true",
+  showGithubProfile: "false",
   display: false
 };
 
@@ -213,67 +188,14 @@ const openSource = {
 const bigProjects = {
   title: "Featured Projects",
   subtitle:
-    "Selected products and engineering projects spanning Android, cloud backends, Linux tooling, ML and developer platforms.",
+    "Selected engineering and ML projects spanning deep learning, computer vision and backend systems.",
   projects: [
     {
-      image: require("./assets/images/logo.png"),
-      projectName: "Note Taking Application",
-      projectDesc:
-        "Feature-rich Android note-taking app with Jetpack Compose UI, Retrofit API integration, Spring Boot backend, MySQL persistence and full CRUD workflows.",
-      footerLink: [
-        {
-          name: "Github Link",
-          url: "https://github.com/Ankit3002/Note-taking-app"
-        }
-      ]
-    },
-    {
-      image: require("./assets/images/foundation.png"),
-      projectName: "PAPPL Printer Application Presets",
-      projectDesc:
-        "Implemented option preset capabilities in the Printer Application Framework to create, edit, copy and delete predefined printer attribute sets on Unix systems.",
-      footerLink: [
-        {
-          name: "Pull Request",
-          url: "https://github.com/michaelrsweet/pappl/pull/314"
-        }
-      ]
-    },
-    {
       image: require("./assets/images/gait_recog.jpg"),
-      projectName: "Gait Recognition",
+      projectName: "Gait Recognition (AI/ML)",
       projectDesc:
-        "Developed a deep learning pipeline for identifying people by walking patterns using U-Net style silhouette generation and metric-learning losses.",
-      footerLink: [
-        {
-          name: "Github Link",
-          url: "https://github.com/Ankit3002/OpenGait/commits/master/"
-        }
-      ]
-    },
-    {
-      image: require("./assets/images/photo.png"),
-      projectName: "Pegasus Text Summarizer",
-      projectDesc:
-        "Fine-tuned the Pegasus language model for academic paper summarization, turning long-form research content into concise summaries.",
-      footerLink: [
-        {
-          name: "Github Link",
-          url: "https://github.com/Ankit3002/Text-Summarizer"
-        }
-      ]
-    },
-    {
-      image: require("./assets/images/cntroller.png"),
-      projectName: "RoboSapiens Gesture Controller",
-      projectDesc:
-        "Built a game controller powered by hand gesture recognition using a CNN classifier trained across five gesture classes with 93% accuracy.",
-      footerLink: [
-        {
-          name: "Github Link",
-          url: "https://github.com/Ankit3002/RoboSapiens"
-        }
-      ]
+        "Built a deep learning model for human identification using gait patterns with a CNN-based encoder-decoder architecture. End-to-end pipeline for data processing, GPU training (CUDA) and evaluation; optimized with MSE and triplet loss, reaching ~90% accuracy.",
+      footerLink: []
     }
   ],
   display: true
@@ -284,33 +206,15 @@ const bigProjects = {
 const achievementSection = {
   title: emoji("Achievements & Certifications 🏆"),
   subtitle:
-    "Certifications, open-source milestones and continuous learning across cloud, backend and systems engineering.",
+    "Certifications and continuous learning across backend engineering, microservices and data systems.",
   achievementsCards: [
-    {
-      title: "Google Summer of Code",
-      subtitle:
-        "Selected contributor with The Linux Foundation, contributing to the Common Unix Printing System and Linux printer application ecosystem.",
-      image: require("./assets/images/GSoC_logo.svg.png"),
-      imageAlt: "Linux Foundation Logo",
-      footerLink: [
-        {
-          name: "GSoC",
-          url: "https://drive.google.com/file/d/1YH46NczfpWhiTlmff50IA-CCQlu2z4zJ/view?usp=sharing"
-        }
-      ]
-    },
     {
       title: "Microservices with Spring Boot",
       subtitle:
-        "Completed microservices training covering Spring Boot, Spring Cloud, Docker and Kubernetes.",
+        "Microservices with Spring Boot, Spring Cloud, Docker and Kubernetes — Udemy.",
       image: require("./assets/images/springboot.webp"),
-      imageAlt: "Certification Logo",
-      footerLink: [
-        {
-          name: "Udemy",
-          url: "https://www.udemy.com/certificate/UC-63e53eee-2901-4a4a-9498-20d4068c4559/"
-        }
-      ]
+      imageAlt: "Spring Boot Certification",
+      footerLink: []
     },
     {
       title: "Tools of The Trade: Linux and SQL",
@@ -362,8 +266,8 @@ const contactInfo = {
   title: emoji("Let's Build Something Great ☎️"),
   subtitle:
     "Have an opportunity, collaboration idea or engineering problem to discuss? My inbox is open.",
-  number: "+91-9149024234",
-  email_address: "hmankit2003@gmail.com"
+  number: "+91-8623916561",
+  email_address: "rudragayu2001@gmail.com"
 };
 
 // Twitter Section
