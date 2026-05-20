@@ -1,0 +1,62 @@
+@font-face {
+  font-family: "Agustina Regular";
+  font-style: normal;
+  font-weight: normal;
+  src: local("Agustina Regular"),
+    url("./assets/fonts/Agustina.woff") format("woff");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: local("Montserrat"),
+    url("./assets/fonts/Montserrat-Regular.ttf") format("woff");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: local("Poppins"),
+    url("./assets/fonts/poppinsMontserrat-Regular.ttf") format("woff");
+  font-display: swap;
+}
+:root {
+  --portfolio-bg: #ffffff;
+  --portfolio-text: #181818;
+}
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+html,
+body {
+  scroll-behavior: smooth;
+  background: var(--portfolio-bg);
+}
+body {
+  margin: 0;
+  font: 18px / 1.65 "Poppins", Poppins, Montserrat, "Montserrat", sans-serif;
+  color: var(--portfolio-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+body:before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background: #ffffff;
+}
+* {
+  box-sizing: border-box;
+}
+::selection {
+  background: rgba(37, 99, 235, 0.22);
+}
+/* Media Query */
+@media (max-width: 1380px) {
+  html,
+  body {
+    font-size: rem;
+    line-height: normal;
+  }
+}
